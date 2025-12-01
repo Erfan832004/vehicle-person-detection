@@ -1,2 +1,2 @@
-# vehicle-person-detection
-object detection project using YOLO to detect persons, vehicles and other objects with confidence scores.
+# Vehicle & Person Detection using YOLOv8
+This project is a computer vision system that detects vehicles and persons in images using YOLOv8.
